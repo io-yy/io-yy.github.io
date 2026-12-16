@@ -205,6 +205,12 @@ body, body[data-theme="desert"], body[data-theme="ocean"] {
   transition: transform 0.4s ease;
 }
 .draft-card:hover .dot { transform: rotate(40deg) scale(1.08); }
+.draft-thumb {
+  flex: none; width: 46px; height: 66px; object-fit: cover; border-radius: 4px;
+  box-shadow: 0 6px 14px -8px rgba(31, 58, 64, 0.55), 0 0 0 1px rgba(31, 58, 64, 0.08);
+  transition: transform 0.4s ease;
+}
+.draft-card:hover .draft-thumb { transform: rotate(-4deg) scale(1.06); }
 .draft-copy { display: grid; gap: 1px; min-width: 0; }
 .draft-copy b { font: 700 18px/1.35 "Noto Serif TC", serif; }
 .draft-copy small { font-size: 16px; color: #56676a; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

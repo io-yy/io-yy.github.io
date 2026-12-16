@@ -38,7 +38,7 @@ function NoteCover({ book, large }) {
 
 function Cover({ book, large }) {
   if (book.handwritten && !book.image) return <NoteCover book={book} large={large} />;
-  if (book.status === "draft" || !book.image) {
+  if (!book.image) {
     return (
       <div className={`cover cover-cells${large ? " large" : ""}`} aria-hidden="true">
         <span>{pick(book, "title")}</span>
@@ -154,7 +154,11 @@ function Shelf({ module }) {
           <div className="draft-grid">
             {drafts.map(([b, i], n) => (
               <ClickableCard key={b.title} label={t(`《${b.title}》書評準備中`, `${pick(b, "title")}: review coming`)} onClick={() => setOpen(i)} padding={0} className="draft-card" style={{ "--i": n }}>
-                <span className="dot" aria-hidden="true" />
+                {b.image ? (
+                  <img className="draft-thumb" src={src(b.image)} alt="" loading="lazy" />
+                ) : (
+                  <span className="dot" aria-hidden="true" />
+                )}
                 <span className="draft-copy">
                   <b>{pick(b, "title")}</b>
                   <small>{pick(b, "author")}</small>

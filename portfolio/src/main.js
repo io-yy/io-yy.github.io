@@ -160,10 +160,15 @@ help.addEventListener("click", (e) => {
       help.close();
   }
 });
-window.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && !document.querySelector("dialog[open]"))
-    closeWork();
-});
+// Capture phase: check before the book dialog handles Escape and closes itself,
+// so one Escape closes only the dialog, not the panel behind it.
+window.addEventListener(
+  "keydown",
+  (e) => {
+    if (e.key === "Escape" && !document.querySelector("dialog[open]")) closeWork();
+  },
+  true,
+);
 document.querySelectorAll(".theme-picker button").forEach((b) =>
   b.addEventListener("click", () => {
     const id = b.dataset.theme;

@@ -195,7 +195,9 @@
               "Regards,"
             ],
             "alt": "Cover of The Member of the Wedding"
-          }
+          },
+          "image": "/assets/cover-wedding.jpg",
+          "alt": "《婚禮之徒》書封"
         },
         {
           "title": "一九八四",
@@ -224,8 +226,11 @@
             "title": "Still Life",
             "author": "Sarah Winman",
             "kicker": "2026 · 3/16",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Still Life"
+          },
+          "image": "/assets/cover-still-life.jpg",
+          "alt": "《靜物畫》書封"
         },
         {
           "title": "夜鶯與玫瑰",
@@ -239,8 +244,11 @@
             "title": "The Nightingale and the Rose",
             "author": "Oscar Wilde",
             "kicker": "2026 · 4/5",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of The Nightingale and the Rose"
+          },
+          "image": "/assets/cover-nightingale.jpg",
+          "alt": "《夜鶯與玫瑰》書封"
         },
         {
           "title": "花衣吹笛手",
@@ -254,8 +262,11 @@
             "title": "Pied Piper",
             "author": "Nevil Shute",
             "kicker": "2026 · 4/9",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Pied Piper"
+          },
+          "image": "/assets/cover-pied-piper.jpg",
+          "alt": "《花衣吹笛手》書封"
         },
         {
           "title": "男孩、鼴鼠、狐狸與馬",
@@ -269,8 +280,11 @@
             "title": "The Boy, the Mole, the Fox and the Horse",
             "author": "Charlie Mackesy",
             "kicker": "2026 · 8/6",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of The Boy, the Mole, the Fox and the Horse"
+          },
+          "image": "/assets/cover-boy-mole.jpg",
+          "alt": "《男孩、鼴鼠、狐狸與馬》書封"
         },
         {
           "title": "剃刀邊緣",
@@ -284,8 +298,11 @@
             "title": "The Razor's Edge",
             "author": "W. Somerset Maugham",
             "kicker": "2026 · 8/18",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of The Razor's Edge"
+          },
+          "image": "/assets/cover-razors-edge.jpg",
+          "alt": "《剃刀邊緣》書封"
         },
         {
           "title": "對男人一無所知的我",
@@ -299,8 +316,11 @@
             "title": "I Who Have Never Known Men",
             "author": "Jacqueline Harpman",
             "kicker": "2026 · 12/1",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of I Who Have Never Known Men"
+          },
+          "image": "/assets/cover-men.jpg",
+          "alt": "《對男人一無所知的我》書封"
         },
         {
           "title": "像這樣的小事",
@@ -314,8 +334,11 @@
             "title": "Small Things Like These",
             "author": "Claire Keegan",
             "kicker": "2026 · 12/9",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Small Things Like These"
+          },
+          "image": "/assets/cover-small-things.jpg",
+          "alt": "《像這樣的小事》書封"
         },
         {
           "title": "集合體",
@@ -329,8 +352,11 @@
             "title": "Assembly",
             "author": "Natasha Brown",
             "kicker": "2026 · 12/9",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Assembly"
+          },
+          "image": "/assets/cover-aggregate.jpg",
+          "alt": "《集合體》書封"
         }
       ],
       "en": {
@@ -398,8 +424,11 @@
             "title": "Makaketonay to paloma'",
             "author": "Nakao Eki Pacidal",
             "kicker": "2026 · 9/17",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Makaketonay to paloma'"
+          },
+          "image": "/assets/cover-banana-leaf.jpg",
+          "alt": "《蕉葉與樹的約定》書封"
         },
         {
           "title": "馴羊記",
@@ -413,8 +442,11 @@
             "title": "What's a Snow Leopard to You?",
             "author": "Hsu Chen-fu",
             "kicker": "2026 · 3/19",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of What's a Snow Leopard to You?"
+          },
+          "image": "/assets/cover-snow-leopard.jpg",
+          "alt": "《馴羊記》書封"
         },
         {
           "title": "城北舊事",
@@ -428,8 +460,11 @@
             "title": "Memories of Taipei: North Side Stories",
             "author": "Hao Yu-hsiang",
             "kicker": "2026 · 12/16",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Memories of Taipei: North Side Stories"
+          },
+          "image": "/assets/cover-north-side.jpg",
+          "alt": "《城北舊事》書封"
         },
         {
           "title": "賣瓜的人",
@@ -443,8 +478,11 @@
             "title": "賣瓜的人",
             "author": "洪倪",
             "kicker": "2026 · 9/11",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of 賣瓜的人"
+          },
+          "image": "/assets/cover-melon.jpg",
+          "alt": "《賣瓜的人》書封"
         }
       ],
       "en": {
@@ -488,8 +526,11 @@
             "title": "I May Be Wrong",
             "author": "Björn Natthiko Lindeblad",
             "kicker": "2026 · 8/24",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of I May Be Wrong"
+          },
+          "image": "/assets/cover-i-may-be-wrong.jpg",
+          "alt": "《我可能錯了》書封"
         },
         {
           "title": "為什麼我們這樣想，那樣做？",
@@ -503,8 +544,11 @@
             "title": "Drivkrafter: Why We Think and Act the Way We Do",
             "author": "Angela Ahola",
             "kicker": "2026 · 2/24",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Drivkrafter: Why We Think and Act the Way We Do"
+          },
+          "image": "/assets/cover-why-we-think.jpg",
+          "alt": "《為什麼我們這樣想，那樣做？》書封"
         },
         {
           "title": "神經可塑性",
@@ -518,8 +562,11 @@
             "title": "Rewire",
             "author": "Nicole Vignola",
             "kicker": "2026 · 3/16",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Rewire"
+          },
+          "image": "/assets/cover-neuroplasticity.jpg",
+          "alt": "《神經可塑性》書封"
         },
         {
           "title": "多巴胺國度",
@@ -533,8 +580,11 @@
             "title": "Dopamine Nation",
             "author": "Anna Lembke",
             "kicker": "2026 · 4/1",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Dopamine Nation"
+          },
+          "image": "/assets/cover-dopamine.jpg",
+          "alt": "《多巴胺國度》書封"
         },
         {
           "title": "你的人生，他們六個說了算！",
@@ -548,8 +598,11 @@
             "title": "High on Life",
             "author": "David JP Phillips",
             "kicker": "2026 · 3/3",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of High on Life"
+          },
+          "image": "/assets/cover-high-on-life.jpg",
+          "alt": "《你的人生，他們六個說了算！》書封"
         },
         {
           "title": "OTPR敏捷工作法",
@@ -563,8 +616,11 @@
             "title": "OTPR敏捷工作法",
             "author": "游舒帆 (Gipi)",
             "kicker": "2026 · 2/26",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of OTPR敏捷工作法"
+          },
+          "image": "/assets/cover-otpr.jpg",
+          "alt": "《OTPR敏捷工作法》書封"
         },
         {
           "title": "商業思維",
@@ -578,8 +634,11 @@
             "title": "Business Thinking",
             "author": "Gipi Yu",
             "kicker": "2026 · 2/27",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Business Thinking"
+          },
+          "image": "/assets/cover-business-thinking.jpg",
+          "alt": "《商業思維》書封"
         },
         {
           "title": "複雜問題簡單解決",
@@ -593,8 +652,11 @@
             "title": "Solvable",
             "author": "Arnaud Chevallier & Albrecht Enders",
             "kicker": "2026 · 3/25",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Solvable"
+          },
+          "image": "/assets/cover-simple-solutions.jpg",
+          "alt": "《複雜問題簡單解決》書封"
         },
         {
           "title": "夠好的工作",
@@ -608,8 +670,11 @@
             "title": "The Good Enough Job",
             "author": "Simone Stolzoff",
             "kicker": "2026 · 8/27",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of The Good Enough Job"
+          },
+          "image": "/assets/cover-good-enough-job.jpg",
+          "alt": "《夠好的工作》書封"
         }
       ],
       "en": {
@@ -673,8 +738,11 @@
             "title": "Daughters of the Bamboo Grove",
             "author": "Barbara Demick",
             "kicker": "2026 · 11/24",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Daughters of the Bamboo Grove"
+          },
+          "image": "/assets/cover-bamboo-sisters.jpg",
+          "alt": "《竹林姊妹》書封"
         },
         {
           "title": "在路上",
@@ -688,8 +756,11 @@
             "title": "On the Road",
             "author": "Jack Kerouac",
             "kicker": "2026 · 8/4",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of On the Road"
+          },
+          "image": "/assets/cover-on-the-road.jpg",
+          "alt": "《在路上》書封"
         },
         {
           "title": "養野兔",
@@ -703,8 +774,11 @@
             "title": "Raising Hare",
             "author": "Chloe Dalton",
             "kicker": "2026 · 8/4",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of Raising Hare"
+          },
+          "image": "/assets/cover-hare.jpg",
+          "alt": "《養野兔》書封"
         },
         {
           "title": "每具屍體都會留下痕跡",
@@ -718,8 +792,11 @@
             "title": "The Nature of Life and Death",
             "author": "Patricia Wiltshire",
             "kicker": "2026 · 8/27",
-            "summary": "Review coming"
-          }
+            "summary": "Review coming",
+            "alt": "Cover of The Nature of Life and Death"
+          },
+          "image": "/assets/cover-every-body.jpg",
+          "alt": "《每具屍體都會留下痕跡》書封"
         }
       ],
       "en": {
