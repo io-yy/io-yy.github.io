@@ -5,6 +5,7 @@ import { mountShelf } from "./bookshelf.jsx";
 import { categories, themes, profile } from "./content.js";
 import { escapeHTML } from "./schema.js";
 import { createIsland } from "./island.js";
+import { t, pick, getLang, setLang, onLang, applyStatic } from "./i18n.js";
 import { ForestAudio } from "./audio.js";
 const $ = (id) => document.getElementById(id),
   visited = new Set(),
@@ -14,13 +15,17 @@ let island,
   started = false,
   toastTimer,
   webglFailed = false;
-document.title = `${profile.title} · 書評作品集`;
-const brand = document.querySelector('.brand > span:last-child');
-if (brand) brand.innerHTML = `${escapeHTML(profile.title)}<small>${escapeHTML(profile.subtitle || 'A WORLD OF CURIOSITY')}</small>`;
-document.querySelector('.welcome h1').innerHTML = `歡迎來到<br /><span>${escapeHTML(profile.title)}<span class="title-dot">。</span></span>`;
-document.querySelector('.welcome-story').textContent = profile.intro || `你好，我是${profile.name}。歡迎來看看我的作品與經歷。`;
-document.querySelector('meta[name="description"]').content = profile.intro || `${profile.name}的個人作品集`;
-$("world").setAttribute('aria-label', `${profile.title}三維場景`);
+function renderProfile() {
+  const title = pick(profile, "title");
+  document.title = `${title} · ${t("書評作品集", "Book reviews")}`;
+  const brand = document.querySelector('.brand > span:last-child');
+  if (brand) brand.innerHTML = `${escapeHTML(title)}<small>${escapeHTML(profile.subtitle || '')}</small>`;
+  document.querySelector('.welcome h1').innerHTML = `${t("歡迎來到", "Welcome to")}<br /><span>${escapeHTML(title)}<span class="title-dot">${t("。", ".")}</span></span>`;
+  document.querySelector('.welcome-story').textContent = pick(profile, "intro") || "";
+  document.querySelector('meta[name="description"]').content = pick(profile, "intro") || title;
+  $("world").setAttribute('aria-label', t(`${title}三維場景`, `${title} 3D island`));
+}
+renderProfile();
 $("camp-total").textContent = String(categories.length).padStart(2,'0');
 $("channel").hidden = !profile.links.length;
 if(profile.links.length) $("channel").textContent = `${profile.links[0].label} ↗`;
@@ -28,23 +33,40 @@ categories.forEach((c, i) => {
   const label = document.createElement("button");
   label.className = "camp-label";
   label.dataset.camp = i;
-  label.setAttribute("aria-label", `走向${escapeHTML(c.name)}`);
-  label.innerHTML = `<span>${c.number}</span>${escapeHTML(c.short)}<i></i>`;
+  label.dataset.role = "label";
   $("camp-labels").append(label);
   const nav = document.createElement("button");
   nav.dataset.camp = i;
-  nav.innerHTML = `<span>${c.number}</span>${escapeHTML(c.name)}`;
-  nav.setAttribute("aria-label", `前往${escapeHTML(c.name)}`);
+  nav.dataset.role = "nav";
   $("category-nav").append(nav);
   const dot = document.createElement("button");
   dot.className = "map-site";
   dot.dataset.camp = i;
   dot.style.left = `${50 + (c.arrival[0] / 28) * 100}%`;
   dot.style.top = `${50 + (c.arrival[1] / 28) * 100}%`;
-  dot.setAttribute("aria-label", `地圖：${escapeHTML(c.name)}`);
+  dot.dataset.role = "dot";
   $("map-sites").append(dot);
 });
+function renderCamps() {
+  document.querySelectorAll("[data-role][data-camp]").forEach((el) => {
+    const c = categories[Number(el.dataset.camp)];
+    const name = escapeHTML(pick(c, "name")), short = escapeHTML(pick(c, "short"));
+    if (el.dataset.role === "label") {
+      el.setAttribute("aria-label", t(`走向${name}`, `Walk to ${name}`));
+      el.innerHTML = `<span>${c.number}</span>${short}<i></i>`;
+    } else if (el.dataset.role === "nav") {
+      el.innerHTML = `<span>${c.number}</span><b class="nav-full">${name}</b><b class="nav-short">${short}</b>`;
+      el.setAttribute("aria-label", t(`前往${name}`, `Go to ${name}`));
+    } else el.setAttribute("aria-label", t(`地圖：${name}`, `Map: ${name}`));
+  });
+}
+renderCamps();
+const boundaryText = {
+  "這裡暫時走不過去，試試旁邊的空地。": "You can't get through here. Try the open ground nearby.",
+  "小島之外是海，沿岸探索就好。": "Beyond the island is sea. Explore along the shore.",
+};
 function toast(text) {
+  if (getLang() === "en") text = boundaryText[text] || text;
   clearTimeout(toastTimer);
   $("toast").textContent = text;
   $("toast").hidden = false;
@@ -54,7 +76,7 @@ function begin() {
   started = true;
   document.body.classList.add("exploring");
   $("welcome").setAttribute("inert", "");
-  $("walk-status").textContent = "點選地面行走 · 拖動環顧 · 走近微光發現故事";
+  $("walk-status").textContent = t("點選地面行走 · 拖動環顧 · 走近微光發現故事", "Tap to walk · drag to look · walk to a glow");
 }
 function closeWork() {
   active = -1;
@@ -74,9 +96,9 @@ function openWork(i) {
   $("panel-number").textContent = c.number;
   $("panel-english").textContent = c.english;
   $("panel-category").textContent = `FIELD NOTES / ${c.number}`;
-  $("work-title").textContent = c.name;
-  $("work-intro").textContent = c.intro;
-  $("work-description").textContent = c.description;
+  $("work-title").textContent = pick(c, "name");
+  $("work-intro").textContent = pick(c, "intro");
+  $("work-description").textContent = pick(c, "description");
   mountShelf($("work-sections"), c.id);
   $("work").scrollTop = 0;
   $("visited-count").textContent = String(visited.size).padStart(2, "0");
@@ -85,7 +107,7 @@ function openWork(i) {
     b.classList.toggle("visited", visited.has(idx));
     b.classList.toggle("active", idx === i);
   });
-  $("walk-status").textContent = `已抵達 · ${c.short}`;
+  $("walk-status").textContent = `${t("已抵達", "Arrived")} · ${pick(c, "short")}`;
 }
 function navigate(i) {
   begin();
@@ -95,7 +117,7 @@ function navigate(i) {
     return;
   }
   island?.travelTo(i);
-  $("walk-status").textContent = `正在走向 · ${categories[i].short}`;
+  $("walk-status").textContent = `${t("正在走向", "Walking to")} · ${pick(categories[i], "short")}`;
 }
 document
   .querySelectorAll("[data-camp]")
@@ -108,7 +130,7 @@ $("continue").addEventListener("click", closeWork);
 $("overview").addEventListener("click", () => {
   closeWork();
   island?.overview();
-  $("walk-status").textContent = `全島視角 · ${categories.length} 個書區，隨心出發`;
+  $("walk-status").textContent = t(`全島視角 · ${categories.length} 個書區，隨心出發`, `Whole island · ${categories.length} shelves, start anywhere`);
 });
 $("home").addEventListener("click", () => {
   closeWork();
@@ -151,7 +173,7 @@ document.querySelectorAll(".theme-picker button").forEach((b) =>
       .querySelectorAll(".theme-picker button")
       .forEach((btn) => btn.setAttribute("aria-pressed", String(btn === b)));
     $("theme-english").textContent = themes[id].english;
-    $("theme-caption").textContent = themes[id].caption;
+    $("theme-caption").textContent = pick(themes[id], "caption");
     const art = $("panel-art");
     const drawings = {
       forest:
@@ -172,14 +194,14 @@ $("sound").addEventListener("click", async () => {
     $("sound").setAttribute("aria-pressed", String(enabled));
     $("sound").setAttribute(
       "aria-label",
-      enabled ? "關閉環境音" : "開啟環境音",
+      enabled ? t("關閉環境音", "Turn sound off") : t("開啟環境音", "Turn sound on"),
     );
     $("sound-waves").setAttribute(
       "d",
       enabled ? "M15 8c3 2 3 6 0 8m3-11c5 4 5 10 0 14" : "m16 9 5 6m0-6-5 6",
     );
   } catch {
-    toast("當前瀏覽器暫時無法播放環境音。");
+    toast(t("當前瀏覽器暫時無法播放環境音。", "This browser can't play the ambient sound right now."));
   }
 });
 document.addEventListener("visibilitychange", () => {
@@ -222,3 +244,14 @@ try {
   $("fallback").hidden = false;
   $("camp-labels").hidden = true;
 }
+applyStatic();
+document.documentElement.lang = getLang() === "en" ? "en" : "zh-Hant";
+$("lang").addEventListener("click", () => setLang(getLang() === "en" ? "zh" : "en"));
+onLang(() => {
+  renderProfile();
+  renderCamps();
+  const theme = document.body.dataset.theme || "forest";
+  $("theme-caption").textContent = pick(themes[theme], "caption");
+  $("walk-status").textContent = t("點選地面行走 · 拖動環顧 · 走近微光發現故事", "Tap to walk · drag to look · walk to a glow");
+  if (active >= 0) openWork(active);
+});

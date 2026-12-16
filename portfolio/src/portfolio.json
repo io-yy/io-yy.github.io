@@ -5,7 +5,11 @@
     "title": "idunno",
     "subtitle": "PETIT À PETIT, SOYEZ TRANQUILLE",
     "intro": "透過閱讀看見另一個世界的視角。寫書評，是為了記住書中留下的回響，有時說得清楚，有時說不清楚。",
-    "links": []
+    "links": [],
+    "en": {
+      "title": "idunno",
+      "intro": "Reading lets me see the world from someone else's window. I write reviews to remember the echoes a book leaves behind: sometimes I can put them into words, sometimes I can't."
+    }
   },
   "modules": [
     {
@@ -40,7 +44,26 @@
           "image": "/assets/module-1-item-1.jpg",
           "alt": "《太陽依舊升起》書封",
           "url": "https://io-yy.github.io/reviews/taiyang.html",
-          "date": "4/4"
+          "date": "4/4",
+          "en": {
+            "title": "The Sun Also Rises",
+            "author": "Ernest Hemingway",
+            "kicker": "Classics · 2026 · 4/4",
+            "quote": "The sun also rises, and every generation has its own shadow.",
+            "summary": "The sun also rises, and every generation has its own shadow.",
+            "translator": "Song Ying-tang",
+            "review": [
+              "The sun also rises, and every generation has its own shadow.",
+              "\"Paris is a moveable feast.\" Hemingway's Paris is always moving: bars, cafés, people and stories of adventure.",
+              "The book is set in Paris in the early twentieth century, where people who drift between bars and cafés set off for a small town in Spain.\nToasts in grand cafés, fishing on country grass, the bullfighting fiesta in Pamplona.\nIs this a carnival of redemption? With one vivid, concrete thing after another, they thin out a dull shadow.",
+              "The bankrupt young gentleman still spends freely; the lady who lives on others still lingers everywhere. Can the lost ever stop?",
+              "The fiesta in Pamplona roared on for seven days without a break. I thought about that.",
+              "\"Nobody ever lives their life all the way up except bullfighters.\" At the end, the bullfighter swings his red cape with style, bruised face and all.",
+              "The answers drift out of reach. What did that generation lose? Only a short time later, the world started another war.",
+              "How romantic is being lost? The sun also rises, and every generation has its own shadow."
+            ],
+            "alt": "Cover of The Sun Also Rises"
+          }
         },
         {
           "id": "daoyemen",
@@ -66,7 +89,26 @@
           "image": "/assets/module-1-item-2.jpg",
           "alt": "《到葉門釣鮭魚》書封",
           "url": "https://io-yy.github.io/reviews/daoyemen.html",
-          "date": "1/14"
+          "date": "1/14",
+          "en": {
+            "title": "Salmon Fishing in the Yemen",
+            "author": "Paul Torday",
+            "kicker": "Classics · 2026 · 1/14",
+            "quote": "Political spin, or a miracle of faith?",
+            "summary": "Political spin, or a miracle of faith?",
+            "translator": "Cheng Ming-hsuan",
+            "review": [
+              "Political spin, or a miracle of faith?",
+              "Salmon from the North Atlantic, swimming in the driest desert country in the Middle East: it sounds as absurd as a fable. People from different cultures stand freely on a riverbank and talk,\nasking why a salmon sometimes takes the fly and sometimes doesn't.",
+              "Maybe there is no right answer to that question, just as there is none for faith itself.",
+              "\"If it fails, the fault is mine, because it means my heart was not pure enough, my eyes not clear enough, my strength not great enough. But if it is God's will, all things are possible.\"",
+              "The sheikh's faith is pure. He believes a shared love can bring people together, across tribes, classes, cultures and borders, even across reason's doubts and nature's limits. That is the power of faith.",
+              "Yet any real project between nations always has politics in it.\nWhere do the salmon come from? Will the prime minister be re-elected? Every detail is a calculation of national interest. What the prime minister wants is the photo of barriers coming down, the ribbon-cutting photo.",
+              "In the end, success or failure always rests on people's effort and calculation. When the calculations agree, everyone is happy. But people don't always win; nature strikes back and plans fall through, and that too may be God's will.",
+              "Faith and politics have long been tangled together. An absurd prophecy comes true, like salmon swimming into a dam in Yemen."
+            ],
+            "alt": "Cover of Salmon Fishing in the Yemen"
+          }
         },
         {
           "id": "youkeshu",
@@ -95,7 +137,30 @@
           ],
           "image": "/assets/module-1-item-3.jpg",
           "alt": "《布魯克林有棵樹》書封",
-          "url": "https://io-yy.github.io/reviews/youkeshu.html"
+          "url": "https://io-yy.github.io/reviews/youkeshu.html",
+          "en": {
+            "title": "A Tree Grows in Brooklyn",
+            "author": "Betty Smith",
+            "kicker": "Classics · 2026",
+            "quote": "The Tree of Heaven is the only tree that grows in a concrete jungle.",
+            "summary": "The Tree of Heaven is the only tree that grows in a concrete jungle.",
+            "translator": "Fang Bo-lin",
+            "review": [
+              "The Tree of Heaven is the only tree that grows in a concrete jungle.",
+              "In a neighbourhood in Brooklyn, New York, there is a story that belongs to Francie.",
+              "Francie's family lives in deep poverty. They go hungry and cold like an expedition bound for the North Pole;\nyet they are also very rich. Going hungry and cold feels like a wild adventure, even though it was never really about reaching the Pole.",
+              "On a holiday afternoon they can sometimes buy a penny's worth of cream bread, even if it's only what the bakery was about to throw away.",
+              "Her father drinks and can't support the family. The only decent clothes he owns are his waiter's uniform. But he has the finest voice and sings songs that make everyone dance. When her little brother sings, shining, he looks just like their father.",
+              "\"In Dublin's fair city, where the girls are so pretty.\"",
+              "Sometimes the small words of poverty are a learned landscape, all around you as you grow up.\nCream bread is a sweet memory, mixed with afternoons chasing her brother and the warmth of her mother's arms. It was a lovely treat; only when she grew up did she learn it was the bakery's day-old bargain.",
+              "But don't those experiences count?",
+              "What seemed like a faint discomfort turns out to be malice aimed at the poor.",
+              "From eleven to sixteen, Francie is as stubborn and tough as Jo in Little Women. She will grow up well, like the tree in her Brooklyn yard: cut down and burned by the stump, it sends out new shoots, a new trunk that grows along the ground until it reaches a place with no washing lines, and then reaches eagerly for the sky.",
+              "The Tree of Heaven is the only tree that grows in a concrete jungle. Like the poor, from blackened branches and cracks in the concrete, she will grow up well.",
+              "Dear Francie."
+            ],
+            "alt": "Cover of A Tree Grows in Brooklyn"
+          }
         },
         {
           "id": "wedding",
@@ -115,7 +180,22 @@
           ],
           "handwritten": true,
           "publisher": "麥田出版",
-          "date": "9/11"
+          "date": "9/11",
+          "en": {
+            "title": "The Member of the Wedding",
+            "author": "Carson McCullers",
+            "kicker": "Classics · 2026 · 9/11",
+            "quote": "Maybe everyone is lonely. Maybe that is what it means to be human.",
+            "summary": "So free, and yet a little lonely.",
+            "review": [
+              "Chère, I finished The Member of the Wedding today. How do I put it? For a moment I seemed to understand the people who love this book: like sitting on a big table in a room with a small lamp lit, the windows pitch-black outside. So free, and yet a little lonely.",
+              "\"Some nights she might be the loneliest girl in the world, like Phoebe. Maybe everyone is lonely. Maybe that is what it means to be human: to know every moment that you are a single being, living in a single body.\"",
+              "Is loneliness hard to bear? I think every kind of life is a choice. Someone who marries and has children has her daily trifles; someone on her own has her long nights. Aren't the trifles lively? Sometimes chaotic, perhaps. Don't the long nights have bright stars? Sometimes starless, perhaps. Every life is good and has something to be said for it.",
+              "I hope lonely people are never defeated by loneliness.",
+              "Regards,"
+            ],
+            "alt": "Cover of The Member of the Wedding"
+          }
         },
         {
           "title": "一九八四",
@@ -124,7 +204,13 @@
           "kicker": "2026 · 1/13",
           "status": "draft",
           "publisher": "野人文化",
-          "date": "1/13"
+          "date": "1/13",
+          "en": {
+            "title": "Nineteen Eighty-Four",
+            "author": "George Orwell",
+            "kicker": "2026 · 1/13",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "靜物畫",
@@ -133,7 +219,13 @@
           "kicker": "2026 · 3/16",
           "status": "draft",
           "publisher": "天培文化",
-          "date": "3/16"
+          "date": "3/16",
+          "en": {
+            "title": "Still Life",
+            "author": "Sarah Winman",
+            "kicker": "2026 · 3/16",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "夜鶯與玫瑰",
@@ -142,7 +234,13 @@
           "kicker": "2026 · 4/5",
           "status": "draft",
           "publisher": "遠流出版",
-          "date": "4/5"
+          "date": "4/5",
+          "en": {
+            "title": "The Nightingale and the Rose",
+            "author": "Oscar Wilde",
+            "kicker": "2026 · 4/5",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "花衣吹笛手",
@@ -151,7 +249,13 @@
           "kicker": "2026 · 4/9",
           "status": "draft",
           "publisher": "逗點文創結社",
-          "date": "4/9"
+          "date": "4/9",
+          "en": {
+            "title": "Pied Piper",
+            "author": "Nevil Shute",
+            "kicker": "2026 · 4/9",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "男孩、鼴鼠、狐狸與馬",
@@ -160,7 +264,13 @@
           "kicker": "2026 · 8/6",
           "status": "draft",
           "publisher": "天下雜誌",
-          "date": "8/6"
+          "date": "8/6",
+          "en": {
+            "title": "The Boy, the Mole, the Fox and the Horse",
+            "author": "Charlie Mackesy",
+            "kicker": "2026 · 8/6",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "剃刀邊緣",
@@ -169,7 +279,13 @@
           "kicker": "2026 · 8/18",
           "status": "draft",
           "publisher": "麥田出版",
-          "date": "8/18"
+          "date": "8/18",
+          "en": {
+            "title": "The Razor's Edge",
+            "author": "W. Somerset Maugham",
+            "kicker": "2026 · 8/18",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "對男人一無所知的我",
@@ -178,7 +294,13 @@
           "kicker": "2026 · 12/1",
           "status": "draft",
           "publisher": "臉譜出版",
-          "date": "12/1"
+          "date": "12/1",
+          "en": {
+            "title": "I Who Have Never Known Men",
+            "author": "Jacqueline Harpman",
+            "kicker": "2026 · 12/1",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "像這樣的小事",
@@ -187,7 +309,13 @@
           "kicker": "2026 · 12/9",
           "status": "draft",
           "publisher": "啟明出版",
-          "date": "12/9"
+          "date": "12/9",
+          "en": {
+            "title": "Small Things Like These",
+            "author": "Claire Keegan",
+            "kicker": "2026 · 12/9",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "集合體",
@@ -196,9 +324,20 @@
           "kicker": "2026 · 12/9",
           "status": "draft",
           "publisher": "臉譜出版",
-          "date": "12/9"
+          "date": "12/9",
+          "en": {
+            "title": "Assembly",
+            "author": "Natasha Brown",
+            "kicker": "2026 · 12/9",
+            "summary": "Review coming"
+          }
         }
-      ]
+      ],
+      "en": {
+        "name": "Classics",
+        "short": "Classics",
+        "intro": "Every generation has its own shadow."
+      }
     },
     {
       "id": "taiwan",
@@ -228,7 +367,22 @@
           "image": "/assets/module-2-item-1.webp",
           "alt": "《鬼地方》書封",
           "url": "https://io-yy.github.io/reviews/guidifang.html",
-          "date": "3/22"
+          "date": "3/22",
+          "en": {
+            "title": "Ghost Town",
+            "author": "Kevin Chen",
+            "kicker": "Taiwanese literature · 2026 · 3/22",
+            "quote": "The hometown we can't go back to, we call a ghost town.",
+            "summary": "The hometown we can't go back to, we call a ghost town.",
+            "review": [
+              "A lively story grows out of a dead-quiet world. A place that exists in both fact and fiction, it is about home, about leaving, about family and about making something of yourself.",
+              "In such a traditional family, everyone's role is bigger than who they are. Role and self get into a fight; the roles shatter with the family, the self breaks into pieces too, and it becomes a ghost town where everyone loses.",
+              "In a family that favours sons, the pressure a daughter-in-law bears is copied again once she becomes a mother-in-law. The eldest daughter, the older sisters, the third daughter who wants to excel, the fourth and fifth fighting for attention, the eldest son with everyone's hopes on him, and the youngest: a boy who isn't much like a boy, a writer, gay, the best student, a murderer.",
+              "Nothing good happens in the ghost town, but it is home, and it weighs heavily in the memories of growing up.",
+              "Are you afraid of ghosts? Ghosts don't exist, and yet they are always there. At home, a ghost is more like the pressure and gloom no one can speak of. So the place becomes a ghost town: the hometown we can't go back to, we call a ghost town."
+            ],
+            "alt": "Cover of Ghost Town"
+          }
         },
         {
           "id": "makaketonay",
@@ -239,7 +393,13 @@
           "kicker": "2026 · 9/17",
           "summary": "書評準備中",
           "status": "draft",
-          "date": "9/17"
+          "date": "9/17",
+          "en": {
+            "title": "Makaketonay to paloma'",
+            "author": "Nakao Eki Pacidal",
+            "kicker": "2026 · 9/17",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "馴羊記",
@@ -248,7 +408,13 @@
           "kicker": "2026 · 3/19",
           "status": "draft",
           "publisher": "時報出版",
-          "date": "3/19"
+          "date": "3/19",
+          "en": {
+            "title": "Taming Sheep",
+            "author": "Hsu Chen-fu",
+            "kicker": "2026 · 3/19",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "城北舊事",
@@ -257,7 +423,13 @@
           "kicker": "2026 · 12/16",
           "status": "draft",
           "publisher": "印刻出版",
-          "date": "12/16"
+          "date": "12/16",
+          "en": {
+            "title": "Old Tales North of the City",
+            "author": "Hao Yu-hsiang",
+            "kicker": "2026 · 12/16",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "賣瓜的人",
@@ -266,9 +438,20 @@
           "kicker": "2026 · 9/11",
           "status": "draft",
           "publisher": "遠流出版",
-          "date": "9/11"
+          "date": "9/11",
+          "en": {
+            "title": "The Melon Seller",
+            "author": "Hung Ni",
+            "kicker": "2026 · 9/11",
+            "summary": "Review coming"
+          }
         }
-      ]
+      ],
+      "en": {
+        "name": "Taiwanese literature",
+        "short": "Taiwan",
+        "intro": "The hometown you can't go back to."
+      }
     },
     {
       "id": "essays",
@@ -285,7 +468,13 @@
           "kicker": "2026 · 3/20",
           "status": "draft",
           "publisher": "商務印書館（北京）",
-          "date": "3/20"
+          "date": "3/20",
+          "en": {
+            "title": "The Logic of Surplus",
+            "author": "Xia Ying",
+            "kicker": "2026 · 3/20",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "我可能錯了",
@@ -294,7 +483,13 @@
           "kicker": "2026 · 8/24",
           "status": "draft",
           "publisher": "先覺出版",
-          "date": "8/24"
+          "date": "8/24",
+          "en": {
+            "title": "I May Be Wrong",
+            "author": "Björn Natthiko Lindeblad",
+            "kicker": "2026 · 8/24",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "為什麼我們這樣想，那樣做？",
@@ -303,7 +498,13 @@
           "kicker": "2026 · 2/24",
           "status": "draft",
           "publisher": "天下文化",
-          "date": "2/24"
+          "date": "2/24",
+          "en": {
+            "title": "Drivkrafter: Why We Think and Act the Way We Do",
+            "author": "Angela Ahola",
+            "kicker": "2026 · 2/24",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "神經可塑性",
@@ -312,7 +513,13 @@
           "kicker": "2026 · 3/16",
           "status": "draft",
           "publisher": "采實文化",
-          "date": "3/16"
+          "date": "3/16",
+          "en": {
+            "title": "Rewire",
+            "author": "Nicole Vignola",
+            "kicker": "2026 · 3/16",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "多巴胺國度",
@@ -321,7 +528,13 @@
           "kicker": "2026 · 4/1",
           "status": "draft",
           "publisher": "日出出版",
-          "date": "4/1"
+          "date": "4/1",
+          "en": {
+            "title": "Dopamine Nation",
+            "author": "Anna Lembke",
+            "kicker": "2026 · 4/1",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "你的人生，他們六個說了算！",
@@ -330,7 +543,13 @@
           "kicker": "2026 · 3/3",
           "status": "draft",
           "publisher": "究竟出版",
-          "date": "3/3"
+          "date": "3/3",
+          "en": {
+            "title": "Six Chemicals Run Your Life",
+            "author": "David JP Phillips",
+            "kicker": "2026 · 3/3",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "OTPR敏捷工作法",
@@ -339,7 +558,13 @@
           "kicker": "2026 · 2/26",
           "status": "draft",
           "publisher": "時報出版",
-          "date": "2/26"
+          "date": "2/26",
+          "en": {
+            "title": "The OTPR Agile Way of Working",
+            "author": "Gipi Yu",
+            "kicker": "2026 · 2/26",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "商業思維",
@@ -348,7 +573,13 @@
           "kicker": "2026 · 2/27",
           "status": "draft",
           "publisher": "時報出版",
-          "date": "2/27"
+          "date": "2/27",
+          "en": {
+            "title": "Business Thinking",
+            "author": "Gipi Yu",
+            "kicker": "2026 · 2/27",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "複雜問題簡單解決",
@@ -357,7 +588,13 @@
           "kicker": "2026 · 3/25",
           "status": "draft",
           "publisher": "日出出版",
-          "date": "3/25"
+          "date": "3/25",
+          "en": {
+            "title": "Solvable",
+            "author": "Arnaud Chevallier & Albrecht Enders",
+            "kicker": "2026 · 3/25",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "夠好的工作",
@@ -366,9 +603,20 @@
           "kicker": "2026 · 8/27",
           "status": "draft",
           "publisher": "天下雜誌",
-          "date": "8/27"
+          "date": "8/27",
+          "en": {
+            "title": "The Good Enough Job",
+            "author": "Simone Stolzoff",
+            "kicker": "2026 · 8/27",
+            "summary": "Review coming"
+          }
         }
-      ]
+      ],
+      "en": {
+        "name": "Philosophy & thinking",
+        "short": "Thinking",
+        "intro": "Hard to follow, worth reading; once understood, worth reading again."
+      }
     },
     {
       "id": "journeys",
@@ -396,7 +644,22 @@
           ],
           "handwritten": true,
           "publisher": "麥田出版",
-          "date": "9/13"
+          "date": "9/13",
+          "en": {
+            "title": "Eat the Buddha",
+            "author": "Barbara Demick",
+            "kicker": "Mystery & journeys · 2026 · 9/13",
+            "quote": "Rangzen means freedom; dhulok means the collapse of time.",
+            "summary": "Their home follows their faith, and their faith has travelled far away.",
+            "review": [
+              "When iron birds fly in the sky and iron horses run on the land, the Tibetans will be scattered across the world like ants.",
+              "Preserving memory has never felt so urgent. Must a story be moving enough, or pitiful enough, before the world remembers it? People are creatures of feeling, after all.",
+              "Tibetans have culture and faith handed down for generations, their own way of life and their own rules. For centuries they have lived in ways suited to the high plateau, and they never got it wrong.",
+              "A ninth-century prophecy foretold the exile of today's Tibetans. They have no home now. Their home follows their faith, and their faith has travelled far away.",
+              "Rangzen means freedom; dhulok means the collapse of time."
+            ],
+            "alt": "Cover of Eat the Buddha"
+          }
         },
         {
           "title": "竹林姊妹",
@@ -405,7 +668,13 @@
           "kicker": "2026 · 11/24",
           "status": "draft",
           "publisher": "麥田出版",
-          "date": "11/24"
+          "date": "11/24",
+          "en": {
+            "title": "Daughters of the Bamboo Grove",
+            "author": "Barbara Demick",
+            "kicker": "2026 · 11/24",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "在路上",
@@ -414,7 +683,13 @@
           "kicker": "2026 · 8/4",
           "status": "draft",
           "publisher": "商周出版",
-          "date": "8/4"
+          "date": "8/4",
+          "en": {
+            "title": "On the Road",
+            "author": "Jack Kerouac",
+            "kicker": "2026 · 8/4",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "養野兔",
@@ -423,7 +698,13 @@
           "kicker": "2026 · 8/4",
           "status": "draft",
           "publisher": "臉譜出版",
-          "date": "8/4"
+          "date": "8/4",
+          "en": {
+            "title": "Raising Hare",
+            "author": "Chloe Dalton",
+            "kicker": "2026 · 8/4",
+            "summary": "Review coming"
+          }
         },
         {
           "title": "每具屍體都會留下痕跡",
@@ -432,9 +713,20 @@
           "kicker": "2026 · 8/27",
           "status": "draft",
           "publisher": "麥田出版",
-          "date": "8/27"
+          "date": "8/27",
+          "en": {
+            "title": "The Nature of Life and Death",
+            "author": "Patricia Wiltshire",
+            "kicker": "2026 · 8/27",
+            "summary": "Review coming"
+          }
         }
-      ]
+      ],
+      "en": {
+        "name": "Mystery & journeys",
+        "short": "Journeys",
+        "intro": "Opening a book because of a place name."
+      }
     }
   ]
 }

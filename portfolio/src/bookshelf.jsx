@@ -13,6 +13,7 @@ import { Heading } from "@astryxdesign/core/Heading";
 import { Text } from "@astryxdesign/core/Text";
 import { categories } from "./content.js";
 import { safeUrl } from "./schema.js";
+import { t, pick } from "./i18n.js";
 
 // Every book shelf lives in the same React root; each zone swaps what it shows.
 let root;
@@ -22,7 +23,7 @@ const stars = (n) => (n ? "★".repeat(n) + "☆".repeat(5 - n) : "");
 
 function NoteCover({ book, large }) {
   // Handwritten notes become text that writes itself in, line by line.
-  const lines = (book.quote || book.summary).split(/(?<=[，。？！；])/).filter(Boolean);
+  const lines = (pick(book, "quote") || pick(book, "summary")).split(/(?<=[，。？！；.?!;,])/).filter((l) => l.trim());
   return (
     <div className={`cover cover-ink${large ? " large" : ""}`} aria-hidden="true">
       <p>
@@ -30,7 +31,7 @@ function NoteCover({ book, large }) {
           <span key={i} style={{ "--d": `${i * 0.9}s` }}>{l}</span>
         ))}
       </p>
-      <small>— 讀書筆記</small>
+      <small>— {t("讀書筆記", "Reading note")}</small>
     </div>
   );
 }
@@ -40,7 +41,7 @@ function Cover({ book, large }) {
   if (book.status === "draft" || !book.image) {
     return (
       <div className={`cover cover-cells${large ? " large" : ""}`} aria-hidden="true">
-        <span>{book.title}</span>
+        <span>{pick(book, "title")}</span>
       </div>
     );
   }
@@ -49,7 +50,7 @@ function Cover({ book, large }) {
       className={`cover${book.handwritten ? " cover-note" : ""}${large ? " large" : ""}`}
       style={{ "--img": `url("${src(book.image)}")` }}
     >
-      <img src={src(book.image)} alt={book.alt || book.title} loading="lazy" />
+      <img src={src(book.image)} alt={pick(book, "alt") || pick(book, "title")} loading="lazy" />
     </div>
   );
 }
@@ -63,36 +64,36 @@ function BookDialog({ books, index, onIndex, onClose }) {
   return (
     <>
       <Dialog isOpen onOpenChange={(open) => !open && onClose()} width={760} maxHeight="88vh" className="book-dialog">
-        <DialogHeader title={book.title} subtitle={book.author} onOpenChange={(open) => !open && onClose()} />
+        <DialogHeader title={pick(book, "title")} subtitle={pick(book, "author")} onOpenChange={(open) => !open && onClose()} />
         <div className="book-detail">
-          <button className="detail-cover" type="button" onClick={() => book.image && setZoom(true)} aria-label={book.image ? `放大：${book.alt || book.title}` : book.title}>
+          <button className="detail-cover" type="button" onClick={() => book.image && setZoom(true)} aria-label={book.image ? t(`放大：${book.title}`, `Enlarge: ${pick(book, "title")}`) : pick(book, "title")}>
             <Cover book={book} large />
-            {book.image && <span className="zoom-hint">點一下放大</span>}
+            {book.image && <span className="zoom-hint">{t("點一下放大", "Tap to enlarge")}</span>}
           </button>
           <div className="detail-copy">
             <div className="detail-meta">
-              <Badge variant="neutral" label={book.kicker} />
-              {book.handwritten && <Badge variant="orange" label="讀書筆記" />}
-              {book.status === "draft" && <Badge variant="gray" label="書評準備中" />}
+              <Badge variant="neutral" label={pick(book, "kicker")} />
+              {book.handwritten && <Badge variant="orange" label={t("讀書筆記", "Reading note")} />}
+              {book.status === "draft" && <Badge variant="gray" label={t("書評準備中", "Review coming")} />}
             </div>
-            {book.rating && <p className="stars" aria-label={`${book.rating} 顆星`}>{stars(book.rating)}</p>}
+            {book.rating && <p className="stars" aria-label={t(`${book.rating} 顆星`, `${book.rating} stars`)}>{stars(book.rating)}</p>}
             <dl className="facts">
-              {book.translator && (<><dt>譯者</dt><dd>{book.translator}</dd></>)}
-              {book.publisher && (<><dt>出版社</dt><dd>{book.publisher}</dd></>)}
+              {book.translator && (<><dt>{t("譯者", "Translator")}</dt><dd>{pick(book, "translator")}</dd></>)}
+              {book.publisher && (<><dt>{t("出版社", "Publisher")}</dt><dd>{pick(book, "publisher")}</dd></>)}
             </dl>
-            {book.quote && <Blockquote>{book.quote}</Blockquote>}
-            {(book.review || []).filter((p, i) => !(i === 0 && p === book.quote)).map((p, i) => (
+            {book.quote && <Blockquote>{pick(book, "quote")}</Blockquote>}
+            {(pick(book, "review") || []).filter((p, i) => !(i === 0 && p === pick(book, "quote"))).map((p, i) => (
               <Text key={i} as="p" className="review-p">{p}</Text>
             ))}
             {book.status === "draft" && (
-              <Text as="p" color="secondary">這本書已經讀完，書評還在醞釀中。</Text>
+              <Text as="p" color="secondary">{t("這本書已經讀完，書評還在醞釀中。", "Finished reading; the review is still brewing.")}</Text>
             )}
             <div className="detail-actions">
-              {url && <Button label="閱讀全文" variant="primary" href={url} target="_blank" />}
+              {url && <Button label={t("閱讀全文", "Full review (in Chinese)")} variant="primary" href={url} target="_blank" />}
               {books.length > 1 && (
                 <>
-                  <Button label="上一本" variant="secondary" onClick={() => go(-1)} />
-                  <Button label="下一本" variant="secondary" onClick={() => go(1)} />
+                  <Button label={t("上一本", "Previous")} variant="secondary" onClick={() => go(-1)} />
+                  <Button label={t("下一本", "Next")} variant="secondary" onClick={() => go(1)} />
                 </>
               )}
             </div>
@@ -100,7 +101,7 @@ function BookDialog({ books, index, onIndex, onClose }) {
         </div>
       </Dialog>
       {book.image && (
-        <Lightbox isOpen={zoom} onOpenChange={setZoom} media={{ src: src(book.image), alt: book.alt || book.title, caption: book.title }} hasZoom />
+        <Lightbox isOpen={zoom} onOpenChange={setZoom} media={{ src: src(book.image), alt: pick(book, "alt") || pick(book, "title"), caption: pick(book, "title") }} hasZoom />
       )}
     </>
   );
@@ -113,8 +114,8 @@ function Shelf({ module }) {
     return (
       <EmptyState
         className="shelf-empty"
-        title="書評準備中"
-        description="這一區的書還在路上，下一篇也許就是它。"
+        title={t("書評準備中", "Reviews coming")}
+        description={t("這一區的書還在路上，下一篇也許就是它。", "Books for this shelf are on their way.")}
         headingLevel={3}
         icon={<span className="cells-icon" aria-hidden="true" />}
       />
@@ -129,7 +130,7 @@ function Shelf({ module }) {
           {full.map(([b, i], n) => (
             <ClickableCard
               key={b.id || b.title}
-              label={`打開《${b.title}》`}
+              label={t(`打開《${b.title}》`, `Open ${pick(b, "title")}`)}
               onClick={() => setOpen(i)}
               padding={0}
               className="book-card"
@@ -137,26 +138,26 @@ function Shelf({ module }) {
             >
               <Cover book={b} />
               <div className="card-copy">
-                <Text size="sm" color="secondary">{b.kicker}</Text>
-                <Heading level={3} type="title" maxLines={2}>{b.title}</Heading>
-                <Text size="sm" color="secondary" maxLines={1}>{b.author}</Text>
-                <span className="stars" aria-label={`${b.rating} 顆星`}>{stars(b.rating)}</span>
-                <Text as="p" size="sm" maxLines={2} className="card-line">{b.summary}</Text>
+                <Text size="sm" color="secondary">{pick(b, "kicker")}</Text>
+                <Heading level={3} type="title" maxLines={2}>{pick(b, "title")}</Heading>
+                <Text size="sm" color="secondary" maxLines={1}>{pick(b, "author")}</Text>
+                <span className="stars" aria-label={t(`${b.rating} 顆星`, `${b.rating} stars`)}>{stars(b.rating)}</span>
+                <Text as="p" size="sm" maxLines={2} className="card-line">{pick(b, "summary")}</Text>
               </div>
             </ClickableCard>
           ))}
         </div>
       )}
       {drafts.length > 0 && (
-        <section className="drafts" aria-label="書評準備中">
-          <p className="drafts-title">今年也讀過 · 書評準備中 <b>{drafts.length}</b></p>
+        <section className="drafts" aria-label={t("書評準備中", "Reviews coming")}>
+          <p className="drafts-title">{t("今年也讀過 · 書評準備中", "Also read this year · reviews coming")} <b>{drafts.length}</b></p>
           <div className="draft-grid">
             {drafts.map(([b, i], n) => (
-              <ClickableCard key={b.title} label={`《${b.title}》書評準備中`} onClick={() => setOpen(i)} padding={0} className="draft-card" style={{ "--i": n }}>
+              <ClickableCard key={b.title} label={t(`《${b.title}》書評準備中`, `${pick(b, "title")}: review coming`)} onClick={() => setOpen(i)} padding={0} className="draft-card" style={{ "--i": n }}>
                 <span className="dot" aria-hidden="true" />
                 <span className="draft-copy">
-                  <b>{b.title}</b>
-                  <small>{b.author}</small>
+                  <b>{pick(b, "title")}</b>
+                  <small>{pick(b, "author")}</small>
                 </span>
               </ClickableCard>
             ))}

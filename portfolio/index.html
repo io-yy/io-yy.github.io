@@ -19,7 +19,7 @@
       <div class="edge-light" aria-hidden="true"></div>
       <div id="loading" role="status">
         <div class="loading-island">✳</div>
-        <p>正在抵達你的好奇心小島…</p>
+        <p data-i18n="loading">正在抵達你的好奇心小島…</p>
         <span>A LITTLE WORLD, A LOT TO DISCOVER.</span>
       </div>
       <header class="topbar">
@@ -32,14 +32,15 @@
         <div class="top-controls">
           <div class="theme-picker" role="group" aria-label="小島主題">
             <button data-theme="forest" aria-pressed="true">
-              <span>♧</span> 森嶼</button
+              <span>♧</span> <i data-i18n="forest">森嶼</i></button
             ><button data-theme="desert" aria-pressed="false">
-              <span>☼</span> 沙洲</button
+              <span>☼</span> <i data-i18n="desert">沙洲</i></button
             ><button data-theme="ocean" aria-pressed="false">
-              <span>≈</span> 淺海
+              <span>≈</span> <i data-i18n="ocean">淺海</i>
             </button>
           </div>
-          <button
+          <button id="lang" class="lang-button" type="button" aria-label="Switch to English">EN</button
+          ><button
             id="sound"
             class="round-button"
             aria-label="開啟環境音"
@@ -71,20 +72,20 @@
         </p>
         <div class="welcome-instructions">
           <p>
-            <span class="instruction-symbol">↔</span><b>拖動環顧</b
-            ><span>360° 看看這座小島</span>
+            <span class="instruction-symbol">↔</span><b data-i18n="dragB">拖動環顧</b
+            ><span data-i18n="dragS">360° 看看這座小島</span>
           </p>
           <p>
-            <span class="instruction-symbol">⌖</span><b>點選行走</b
-            ><span>走近微光，發現我的故事</span>
+            <span class="instruction-symbol">⌖</span><b data-i18n="walkB">點選行走</b
+            ><span data-i18n="walkS">走近微光，發現我的故事</span>
           </p>
         </div>
         <button id="explore" class="primary-button">
-          出發，去逛逛 <span>↗</span></button
+          <i data-i18n="explore">出發，去逛逛</i> <span>↗</span></button
         ><button id="channel" class="channel-link">
           與我聯絡 <span>↗</span>
         </button>
-        <p class="welcome-note">也可以使用 WASD / 方向鍵自由行走</p>
+        <p class="welcome-note" data-i18n="note">也可以使用 WASD / 方向鍵自由行走</p>
       </section>
       <div id="camp-labels" aria-label="島上的書區"></div>
       <aside id="work" class="work-panel" aria-label="作品分類詳情" hidden>
@@ -136,7 +137,7 @@
           <p id="work-description"></p>
           <div id="work-sections"></div>
           <button id="continue" class="continue-button">
-            繼續逛小島 <span>→</span>
+            <i data-i18n="continue">繼續逛小島</i> <span>→</span>
           </button>
         </div>
       </aside>
@@ -158,7 +159,7 @@
             <circle cx="12" cy="12" r="8" />
             <path d="M4 12h16M12 4c5 4 5 12 0 16-5-4-5-12 0-16Z" />
           </svg>
-          全島視角 <span>↗</span>
+          <i data-i18n="overview">全島視角</i> <span>↗</span>
         </button>
         <div class="minimap" aria-label="全島位置圖">
           <span class="map-north">N</span>
@@ -167,7 +168,7 @@
             <div id="map-sites"></div>
             <span id="map-player" aria-label="你的位置"></span>
           </div>
-          <span class="map-caption"><i></i> 你在這裡</span>
+          <span class="map-caption"><i></i> <em data-i18n="here">你在這裡</em></span>
         </div>
         <div class="compass" aria-hidden="true">
           <span id="compass-needle">↑</span><span>N</span>
@@ -185,11 +186,11 @@
         ></nav>
         <div class="discovery">
           <span id="visited-count">00</span
-          ><span>/ <b id="camp-total">04</b><small>書區探索</small></span>
+          ><span>/ <b id="camp-total">04</b><small data-i18n="explored">書區探索</small></span>
         </div>
       </footer>
       <div id="walk-status" class="walk-status" role="status">
-        點選地面，自由探索
+        <span data-i18n="status">點選地面，自由探索</span>
       </div>
       <div class="touch-pad" aria-label="移動方向控制">
         <button data-dir="0,-1" aria-label="向前走">↑</button
@@ -203,42 +204,42 @@
           ×
         </button>
         <p class="eyebrow">A FIELD GUIDE</p>
-        <h2>小島漫遊指南</h2>
-        <p class="help-intro">
+        <h2 data-i18n="helpT">小島漫遊指南</h2>
+        <p class="help-intro" data-i18n-html="helpI">
           不必按順序，也沒有規定路線。<br />找到微光，就能找到一個故事。
         </p>
         <dl>
           <div>
-            <dt>環顧小島</dt>
-            <dd>滑鼠按住拖動 / 單指拖動，360° 旋轉；視角俯仰有邊界。</dd>
+            <dt data-i18n="h1t">環顧小島</dt>
+            <dd data-i18n="h1d">滑鼠按住拖動 / 單指拖動，360° 旋轉；視角俯仰有邊界。</dd>
           </div>
           <div>
-            <dt>靠近風景</dt>
-            <dd>滾輪 / 雙指捏合縮放，始終停留在舒適的觀看範圍。</dd>
+            <dt data-i18n="h2t">靠近風景</dt>
+            <dd data-i18n="h2d">滾輪 / 雙指捏合縮放，始終停留在舒適的觀看範圍。</dd>
           </div>
           <div>
-            <dt>自由行走</dt>
-            <dd>點選地面，或使用 WASD / 方向鍵。手機可按住左下方向按鈕。</dd>
+            <dt data-i18n="h3t">自由行走</dt>
+            <dd data-i18n="h3d">點選地面，或使用 WASD / 方向鍵。手機可按住左下方向按鈕。</dd>
           </div>
           <div>
-            <dt>發現故事</dt>
-            <dd>
+            <dt data-i18n="h4t">發現故事</dt>
+            <dd data-i18n="h4d">
               走進發光圓點會開啟書區。點選分類或地圖示記，也會帶你走過去。
             </dd>
           </div>
           <div>
-            <dt>切換世界</dt>
-            <dd>森嶼、沙洲、淺海擁有不同風景，書區故事和你的位置保持不變。</dd>
+            <dt data-i18n="h5t">切換世界</dt>
+            <dd data-i18n="h5d">森嶼、沙洲、淺海擁有不同風景，書區故事和你的位置保持不變。</dd>
           </div>
         </dl>
-        <p class="help-foot">
+        <p class="help-foot" data-i18n-html="helpF">
           湖泊和岸邊會擋住腳步，不會掉出小島。<br />按 Esc 可關閉詳情或指南。
         </p>
-        <button id="help-done" class="primary-button">知道了，出發 ↗</button>
+        <button id="help-done" class="primary-button"><i data-i18n="helpDone">知道了，出發</i> ↗</button>
       </dialog>
       <div id="fallback" hidden>
-        <h2>這座小島需要 WebGL 支援</h2>
-        <p>仍可透過下方分類閱讀內容。換用支援 WebGL 的瀏覽器即可自由漫遊。</p>
+        <h2 data-i18n="fbT">這座小島需要 WebGL 支援</h2>
+        <p data-i18n="fbD">仍可透過下方分類閱讀內容。換用支援 WebGL 的瀏覽器即可自由漫遊。</p>
       </div>
     </main>
     <script type="module" src="/src/main.js"></script>

@@ -240,3 +240,19 @@ body, body[data-theme="desert"], body[data-theme="ocean"] {
   .cover-ink span { animation: none; background: none; color: var(--teal); }
   .cover-ink small { animation: none; opacity: 1; }
 }
+[data-i18n] { font-style: normal; }
+.lang-button {
+  min-width: 44px; height: 44px; padding: 0 12px; border-radius: 999px;
+  background: #fffaf2e6; color: var(--wine); font: 700 15px "Noto Sans TC", sans-serif;
+  box-shadow: 0 6px 18px -10px #1f3a4066; transition: transform 0.25s ease, background 0.25s ease;
+}
+.lang-button:hover { transform: translateY(-1px); background: #fff; }
+html[lang="en"] body { word-break: normal; }
+.category-nav b { font-weight: inherit; }
+.category-nav .nav-short { display: none; }
+@media (max-width: 640px) {
+  .category-nav .nav-full { display: none; }
+  .category-nav .nav-short { display: inline; }
+}
+html[lang="en"] .cover-ink p { font-size: 16px; line-height: 1.5; }
+html[lang="en"] .cover-ink.large p { font-size: 19px; }
