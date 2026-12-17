@@ -189,6 +189,13 @@ body, body[data-theme="desert"], body[data-theme="ocean"] {
   .book-card, .book-card .cover img { transition: none; }
 }
 .book-dialog, dialog:has(.book-detail) { width: min(860px, 94vw) !important; max-width: 94vw !important; }
+/* The dialog body clips long reviews; let it scroll so the whole review can be read. */
+dialog:has(.book-detail) > div:has(> .book-detail) {
+  overflow-y: auto !important;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-gutter: stable;
+}
 .drafts { margin: 22px 0 6px; }
 .drafts-title { font: 700 18px "Noto Serif TC", serif; color: var(--wine); margin: 0 0 10px; }
 .drafts-title b { display: inline-grid; place-items: center; min-width: 24px; height: 24px; margin-left: 6px; border-radius: 999px; background: var(--olive); color: #fff; font: 700 16px "Noto Sans TC"; }
@@ -262,3 +269,10 @@ html[lang="en"] body { word-break: normal; }
 }
 html[lang="en"] .cover-ink p { font-size: 16px; line-height: 1.5; }
 html[lang="en"] .cover-ink.large p { font-size: 19px; }
+
+/* The "full review" link button picked up the page's link colour; keep its label readable on wine. */
+dialog:has(.book-detail) a.astryx-button { color: var(--color-on-accent) !important; }
+/* On wide screens the cover stays in view while the review scrolls. */
+@media (min-width: 641px) {
+  .book-detail > :first-child { position: sticky; top: 0; align-self: start; }
+}
