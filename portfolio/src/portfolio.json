@@ -541,6 +541,50 @@
       "intro": "讀不懂也想讀，讀懂了想再讀一次。",
       "items": [
         {
+          "id": "breath",
+          "title": "當呼吸化為空氣：一位天才神經外科醫師最後的生命洞察",
+          "author": "保羅．卡拉尼提（Paul Kalanithi）",
+          "translator": "唐勤",
+          "publisher": "時報出版",
+          "rating": 4,
+          "year": "2026",
+          "date": "12/17",
+          "kicker": "哲學與思考 · 2026 · 12/17",
+          "summary": "人會死，而在死亡來到自己面前時，我們才會開始學習好好活著。",
+          "quote": "人會死，而在死亡來到自己面前時，我們才會開始學習好好活著。",
+          "review": [
+            "人會死，而在死亡來到自己面前時，我們才會開始學習好好活著。",
+            "讀這本書時，我一直想到病房裡的那扇窗，和加護病房裡不停閃動的監視器，也想到很喜歡的醫療劇《機智醫生生活》。",
+            "社會對醫生的尊重，何嘗不是來自於此？生病，是一個人最脆弱同時也最私密的時刻，醫生在以過人的判斷成為指引者，是病人相信並託付的人。他與死神搏鬥，是大船的掌舵手，使人心安。從人性的角度而言，醫生是一生的善舉與使命。",
+            "但生命是脆弱的，生活也是。負責任與在乎帶來的高壓、高工時與三餐不繼，也會壓垮這些善良的人。午餐吃著冰淇淋三明治時接到搶救電話，搶救沒有成功，冰淇淋三明治倒是沒有完全融化。這可以是一種慶幸嗎？作者說，那是他道德感下降得比上升還多的時刻。",
+            "醫生是人，他也會生病。前一天他還在治療瀕死的病人，第二天他變成病人，成為等待被幫助的人。\n當希望一次又一次擦肩，死亡一次又一次敲門，一生都在叩問生命與死亡意義的人，寫下：",
+            "「醫師的職責不是峻拒死亡，也不是使病人回復舊有生命，而是敞開雙臂，擁抱生命已經分崩離析的病人及家屬，努力幫他們重新站起，去面對、去弄清楚他們本身存在的意義。」",
+            "而他最後留給女兒凱迪的話，是我最喜歡的一段：",
+            "「在人生中，妳會有數不清的場合需要介紹自己，除了列舉妳擔任過的職位、做過的事以及對世界的價值，我衷心希望，妳能牢牢記住，妳曾使一個人在臨終前的日子，充滿著豐沛的喜悅。在我過去的歲月，從沒有過這樣的心情，沒有欲求和渴望，只是靜靜地感到愉悅、深深滿足。就在此時此刻，這具有重大而非凡的意義。」"
+          ],
+          "en": {
+            "title": "When Breath Becomes Air",
+            "author": "Paul Kalanithi",
+            "translator": "Tang Qin",
+            "kicker": "Philosophy & thinking · 2026 · 12/17",
+            "summary": "We all die, and only when death stands before us do we begin to learn how to live well.",
+            "quote": "We all die, and only when death stands before us do we begin to learn how to live well.",
+            "review": [
+              "We all die, and only when death stands before us do we begin to learn how to live well.",
+              "Reading this book, I kept thinking of the window in a hospital ward and the monitors that never stop flickering in intensive care. I also thought of a medical drama I love, Hospital Playlist.",
+              "Isn't this where society's respect for doctors comes from? Illness is when a person is at their most fragile and most private. With uncommon judgement the doctor becomes a guide, the one the patient trusts and hands themselves to. He wrestles with death, he is the helmsman of a great ship, and he puts people at ease. In human terms, being a doctor is a lifetime of good deeds and a calling.",
+              "But life is fragile, and so is living. The pressure that comes with responsibility and caring, the long hours and skipped meals, can crush these good people too. He gets a call to resuscitate a patient while eating an ice-cream sandwich for lunch; the patient doesn't make it, but the ice-cream sandwich hasn't quite melted. Can that count as a small mercy? The author says it was a moment when his sense of morality sank more than it rose.",
+              "A doctor is human, and he falls ill too. One day he is treating dying patients; the next he is a patient himself, waiting to be helped.\nAs hope slips past again and again and death knocks again and again, a man who spent his whole life asking what life and death mean writes:",
+              "\"A doctor's duty is not to fend off death or to give patients back their old lives, but to open their arms to patients and families whose lives have fallen apart, and to help them stand up again, face, and make sense of their own existence.\"",
+              "And his last words to his daughter Cady are my favourite passage:",
+              "\"There will be countless times in your life when you need to introduce yourself. Besides listing the posts you have held, the things you have done and your worth to the world, I truly hope you will always remember that you filled a dying man's days with abundant joy. In all my years I never felt this way: no wants, no longing, only quiet delight and deep contentment. Here and now, that means something enormous.\""
+            ],
+            "alt": "Cover of When Breath Becomes Air"
+          },
+          "image": "/assets/cover-breath.jpg",
+          "alt": "《當呼吸化為空氣》書封"
+        },
+        {
           "title": "剩餘的邏輯",
           "author": "夏瑩",
           "summary": "書評準備中",
